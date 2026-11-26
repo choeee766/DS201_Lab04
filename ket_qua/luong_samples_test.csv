@@ -1,0 +1,4 @@
+﻿id,source,reference,hypothesis,rougeL_f1,rougeL_precision,rougeL_recall,src_len,ref_len,hyp_len,loai_mau
+1776,and now i do that .,và bây giờ tôi làm điều đó .,và giờ tôi đã làm điều đó .,0.875,0.875,0.875,6,8,8,1. Dịch đúng / Tốt
+1401,we call it the water canary .,chúng tôi gọi nó là : máy kiểm tra nước hoàng yến .,chúng tôi gọi là là nước .,0.6,0.8571428571428571,0.46153846153846156,7,13,7,2. Dịch đúng một phần
+83,"15 chinese , vietnamese crew missing after panamanian vessel sinks near central coast",15 thuyền viên trung quốc và việt nam mất tích sau khi tàu panama chìm gần bờ biển miền trung,"50 năm , , <unk> đã đã được được <unk> <unk> <unk> <unk> <unk> <unk> <unk> <unk> .",0.0,0.0,0.0,13,20,18,3. Dịch sai / Kém

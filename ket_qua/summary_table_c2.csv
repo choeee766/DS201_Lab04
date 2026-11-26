@@ -1,0 +1,4 @@
+﻿Mô hình,ROUGE-L dev,ROUGE-L test,BLEU dev,BLEU test,Best Epoch,Số tham số,Giây/epoch
+Bài 1. Không attention,0.2298,0.2346,2.34,2.61,10,7500963,74.15
+Bài 2. Bahdanau,0.2975,0.3138,4.56,5.83,10,8025763,117.94
+Bài 3. Luong,0.2905,0.3054,4.49,5.52,10,7959971,107.88

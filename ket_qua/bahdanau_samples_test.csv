@@ -1,0 +1,4 @@
+﻿id,source,reference,hypothesis,rougeL_f1,rougeL_precision,rougeL_recall,src_len,ref_len,hyp_len,loai_mau
+907,( laughter ) ( applause ) thank you .,( cười ) ( vỗ tay ) cám ơn .,( cười ) ( vỗ tay ) cảm ơn .,0.9,0.9,0.9,9,10,10,1. Dịch đúng / Tốt
+1802,and it also looked like infectious epidemics .,và nó cũng trông giống như những cơn dịch lây lan .,và nó giống như những như <unk> .,0.6,0.75,0.5,8,12,8,2. Dịch đúng một phần
+83,"15 chinese , vietnamese crew missing after panamanian vessel sinks near central coast",15 thuyền viên trung quốc và việt nam mất tích sau khi tàu panama chìm gần bờ biển miền trung,"50 năm , , <unk> đã đã được được <unk> <unk> <unk> <unk> <unk> <unk> <unk> .",0.0,0.0,0.0,13,20,17,3. Dịch sai / Kém

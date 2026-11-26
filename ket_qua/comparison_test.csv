@@ -1,0 +1,4 @@
+model,rougeL_f1,rougeL_precision,rougeL_recall,bleu,bleu_signature
+none,0.23461343441837604,0.2608297568578331,0.21614675776820175,2.614806096629953,nrefs:1|case:mixed|eff:no|tok:none|smooth:exp|version:2.6.0
+bahdanau,0.31378363154985667,0.3402520401936074,0.2957449049585218,5.829538258694456,nrefs:1|case:mixed|eff:no|tok:none|smooth:exp|version:2.6.0
+luong,0.30535601017098646,0.3315210932048909,0.2872717663449436,5.517902010271053,nrefs:1|case:mixed|eff:no|tok:none|smooth:exp|version:2.6.0
